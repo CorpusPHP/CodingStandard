@@ -12,7 +12,7 @@ Corpus Coding Standard for [PHP_CodeSniffer](https://github.com/squizlabs/PHP_Co
 
 - **php**: >=7.4
 - **dealerdirect/phpcodesniffer-composer-installer**: *
-- **slevomat/coding-standard**: ^8.31
+- **slevomat/coding-standard**: ^8.32
 - **squizlabs/php_codesniffer**: ^4.0
 
 ## Installing
