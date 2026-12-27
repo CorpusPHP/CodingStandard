@@ -131,20 +131,29 @@ if( $foo == true ){
 
 Sniff: `Corpus.Methods.ClosureSpacing`
 
-Force whitespace between function/fn keyword and opening paren on closures.
+Force whitespace between function/fn keyword and opening paren on closures, except when the parameters
+start on their own line, in which case there must be none.
 
 **Example:**
 
 ```php
-$foo = function ( string $foo ) { echo $foo; };
-$bar = fn ( int $bar ) => $bar + 1;
+$foo = function( string $foo ) { echo $foo; };
+$bar = fn( int $bar ) => $bar + 1;
+$baz = function (
+    string $foo,
+    int $bar
+) { echo $foo . $bar; };
 ```
 
 Becomes:
 
 ```php
-$foo = function( string $foo ) { echo $foo; };
-$bar = fn( int $bar ) => $bar + 1;
+$foo = function ( string $foo ) { echo $foo; };
+$bar = fn ( int $bar ) => $bar + 1;
+$baz = function(
+    string $foo,
+    int $bar
+) { echo $foo . $bar; };
 ```
 
 ### Class: Corpus\Sniffs\Methods\MethodParameterFormattingSniff
